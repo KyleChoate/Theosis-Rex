@@ -10,6 +10,8 @@ data/insert/
 data/finalize/
 db_config.py
 
+site/
+
 # User-specific files
 *.rsuser
 *.suo
