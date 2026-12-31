@@ -62,28 +62,34 @@ The third group includes:
 1. **Concept** – An abstract notion or idea (ex: a field of study)
 2. **Object** – A material thing
 3. **Event** – An action or occurrence
-4. **Place** –  A location
+4. **Place** – A location
 
-Deviating from FRBR, T-Rex has additional relationships between subjects and persons/corporations. This to minimize the redundancy of duplicate tags that are associated with authors more than an individual work. For example, Saint Augustine is an author from the Patristic Era. 
+The entities in all three groups are connected to the work entity by a **subject 
+relationship**. 
 
-![Group 3 Entity Relationships](../assets/images/frbr/group_three_entities.png)  
-*Figure 2.3 – All Group 3 entities and how they relate to Group 1*
+Subject relationships allow for *any of the entities in all three groups*, including a work itself, to be the subject of a work. A work may be about a concept, an object, an event, or place; it may be about a person or corporate body; it may be about an expression, a manifestation, or an item; it may be about another work. 
 
-### 2.2 Aggregates
+The logical connection between a work and a related subject entity serves as the basis both for identifying the subject of an individual work and for ensuring that all works relevant to a given subject are linked to that subject.
 
-FRBR allows for aggregate and component entities. For example, a work may represent a collection of individual works brought together by an editor (e.g., works in the *The Fathers of the Church* series). Additionally, a work may represent an intellectually or artistically discrete component of a larger work, such as an article in a journal, a chapter of a book, paintings inside an art book, etc. 
+![Subject Relationship Example](../assets/images/frbr/relationships/subject.svg)  
+*Figure 2.3 – A diagram of the subject relationship*
+
+
+
+
+### 2.2 Aggregate and Component Entities
+
+FRBR allows for aggregate and component entities. When discussing recursive relationships, there are a few important definitions:
+
+* **Aggregate** – A whole entity formed by bringing together multiple independent, self-contained works (or expressions/manifestations) into a single collective resource, such as a monograph series (e.g. *The Fathers of the Church*), an anthology, or a collected edition.
+* **Component** – An intellectually or artistically distinct part that belongs to, and is dependent upon, a larger whole entity, such as a chapter of a book or an article in a journal.
 
 Entities at the aggregate or component level operate in the same way as entities at the integral unit level; they are defined in the same terms, they share the same characteristics, and they are related to one another in the same way as entities at the integral unit level.  
 
-For example, look at Figure 2.4. The Bible is a work; however, there are many works inside the Bible. The two testaments may be considered unique works on their own. In each testament, there are many different works, too. 
+For example, look at Figure 2.4. The Bible is one work; however, the two testaments may be considered unique works on their own. In each testament, there are many different, unique works with their own authors, as well. Furthermore, if a publisher produces a study Bible with scholarly footnotes at the bottom of each page, that edition is distinct from a standard Bible, forming an aggregate work by combining the biblical text with the separate work of the footnotes.
 
 ![Example Aggregate Work](../assets/images/frbr/aggregate_work.png)  
 *Figure 2.4 – An example of aggregate and component works inside the Bible*
-
-FRBR includes many aggregate and component relationship types across various forms of media. To dumb down this conceptual model, relationships here will typically be depicted in an A->B relationship, where A relatates B. For example, if A=Old_Testament, B=Genesis, relates=Includes, then Old_Testament Includes Genesis. 
-
-To view how FRBR actually represents aggregate and component works, review Sections 5.3.1.1., 5.3.2.1, 5.3.4.1, and 5.3.6.1 in the FRBR handbook. Later sections provide additional information on aggregate and component entities.
-
 
 ## 3. Entities in Detail
 
@@ -91,21 +97,43 @@ To view how FRBR actually represents aggregate and component works, review Secti
 
 Review [Group One](#group-one) for details about what a Work entity is. 
 
-![Example Aggregate Work](../assets/images/frbr/entities/work.png)  
+![Example Aggregate Work](../assets/images/frbr/entities/work.svg)  
 *Figure 3.1 – The work entity*
 
 #### Work Attributes
 
-1. **Form** – The type of creative structure it has, such as a novel, play, poem, essay, symphony, concerto, painting, webpage, or map.
-2. **Date** – When year the work was finalized. 
-3. **Language** – The initial language of a work. Expressions may differ in language from an initial work. For example, there is only one *Confessions* by Saint Augustine and it is in Latin, but there are many expressions that are English translations. 
-4. **Title** – The name of the work. The title should identify the work in the vernacular (i.e., Latin works should be given its translated name). 
+The following are the attributes associated with works under FRBR. This does not represent the database's implementation, but the conceptual design of FRBR. 
+
+1. **Title of Work** – The name given to a Work. A Work may have several titles, particularly if it has appeared under different names or in different languages. For consistency, one title is generally selected as the *uniform title*, while other titles can be recorded as variants. For example, a Latin work may be identified by the title most commonly used to refer to it in modern scholarship.
+
+2. **Form of Work** – The general kind of creative work it is. Examples include a novel, play, poem, essay, biography, symphony, concerto, sonata, map, drawing, painting, or photograph.
+
+3. **Date of Work** – When the Work was originally created. This is usually recorded as a year, though it may be a range of years. If the date of creation is unknown, the date of its first publication or release may be used instead.
+
+4. **Other Distinguishing Characteristics** – Additional information that helps distinguish a Work from another Work with the same or a similar title. For example, the place of origin might distinguish two medieval plays that share the same title.
+
+5. **Intended Termination** – Whether the Work was conceived as having a definite ending or was intended to continue indefinitely. For example, a completed novel has a definite ending, while an ongoing periodical is intended to continue.
+
+6. **Intended Audience** – The group of people for whom the Work was created. This may be described by age group, educational level, or another relevant characteristic. Examples include children, young adults, adults, and university students.
+
+7. **Context for the Work** – The historical, social, intellectual, artistic, or other circumstances in which the Work was originally conceived. For example, a Work might have been written in response to a particular political movement or within a particular artistic tradition.
+
+8. **Medium of Performance (Musical Works)** – The instruments, voices, or other means for which a musical Work was originally composed. Examples include piano, violin, orchestra, or men's voices.
+
+9. **Numeric Designation (Musical Works)** – A number or identifying code assigned to a musical Work by its composer, publisher, or a musicologist. Examples include an opus number, serial number, or thematic catalogue number, such as the Köchel numbers assigned to Mozart's works.
+
+10. **Key (Musical Works)** – The musical key in which the Work was originally composed. For example, D major or C minor.
+
+11. **Coordinates (Cartographic Works)** – The geographical or celestial coordinates defining the boundaries of the area represented by a map, chart, or other cartographic Work.
+
+12. **Equinox (Cartographic Works)** – The year used as a reference point for a celestial chart or model.
+
 
 #### Distinguishing Works
 
 TODO
 
-#### Aggregate Works
+#### Work Relationships
 
 FRBR has a handful of different aggregate works. However, there are only a few that are relevant to T-Rex. 
 
