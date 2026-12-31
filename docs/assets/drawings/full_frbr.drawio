@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="c2W5Pj-BhzEUVd0pZRD_">
-    <mxGraphModel dx="1357" dy="1326" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4750" dy="3191" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -367,18 +367,6 @@
         </mxCell>
         <mxCell id="XrTPm7MhtCqFo8TEkaWV-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;fillColor=#FFFF99;" value="edition" vertex="1">
           <mxGeometry height="40" width="100" x="311" y="340" as="geometry" />
-        </mxCell>
-        <mxCell id="XrTPm7MhtCqFo8TEkaWV-4" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFFF99;" value="expressions are variations of versions and/or slight modifications: editions, translations, revisions, abridged, arranged)&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;It is the expression if reprint, copy, exact reproduction, facsimile, and/or reprint&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="228" x="-111" y="371" as="geometry" />
-        </mxCell>
-        <mxCell id="XrTPm7MhtCqFo8TEkaWV-5" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#99FF99;" value="works are unique if it is a summary, abstract, digest, &quot;free translation&quot;, dramatization, novelization, screenplay, change in genre, parody, imitation, adaptations&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;A descriptive work is a review, a casebook, criticism, evaluation, annotated edition, and/or commentary&lt;/div&gt;" vertex="1">
-          <mxGeometry height="206" width="228" x="-111" y="919" as="geometry" />
-        </mxCell>
-        <mxCell id="XrTPm7MhtCqFo8TEkaWV-6" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FFCC99;" value="manifestations of" vertex="1">
-          <mxGeometry height="195" width="228" x="-298" y="-168" as="geometry" />
-        </mxCell>
-        <mxCell id="XrTPm7MhtCqFo8TEkaWV-7" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#FF9999;" value="items are physical copies of a manifestation, distinct spatially rather than in terms of content" vertex="1">
-          <mxGeometry height="195" width="228" x="-186" y="-740" as="geometry" />
         </mxCell>
         <mxCell id="XrTPm7MhtCqFo8TEkaWV-81" connectable="0" parent="1" style="group" value="" vertex="1">
           <mxGeometry height="450" width="402.5" x="612" y="-586" as="geometry" />
