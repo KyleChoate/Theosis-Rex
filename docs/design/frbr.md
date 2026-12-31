@@ -61,10 +61,10 @@ The entities in the third group represent an additional set of entities that ser
 
 The third group includes:
 
-1. **Concept** – An abstract notion or idea
+1. **Concept** – An abstract notion or idea (ex: a field of study)
 2. **Object** – A material thing
 3. **Event** – An action or occurrence
-4. **place** –  A location
+4. **Place** –  A location
 
 Deviating from FRBR, T-Rex has additional relationships between subjects and persons/corporations. This to minimize the redundancy of duplicate tags that are associated with authors more than an individual work. For example, Saint Augustine is an author from the Patristic Era. 
 
@@ -73,13 +73,9 @@ Deviating from FRBR, T-Rex has additional relationships between subjects and per
 
 ### 2.2 Aggregates
 
-FRBR allows for aggregate and component entities. 
+FRBR allows for aggregate and component entities. For example, a work may represent a collection of individual works brought together by an editor (e.g., works in the *The Fathers of the Church* series). Additionally, a work may represent an intellectually or artistically discrete component of a larger work, such as an article in a journal, a chapter of a book, paintings inside an art book, etc. 
 
-For example, a work may represent a collection of individual works brought together by an editor. Additionally, a work may represent an intellectually or artistically discrete component of a larger work, such as a 
-chapter of a report, a segment of a map, an article in a journal, etc. 
-
-For the purposes of the model, entities at the aggregate or component level operate in the same way as entities at the integral unit level; they are defined in the same terms, 
-they share the same characteristics, and they are related to one another in the same way as entities at the integral unit level.  
+Entities at the aggregate or component level operate in the same way as entities at the integral unit level; they are defined in the same terms, they share the same characteristics, and they are related to one another in the same way as entities at the integral unit level.  
 
 Sections TODO provide additional information on aggregate and component entities in the context of whole/part relationships.
 
