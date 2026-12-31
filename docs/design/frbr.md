@@ -3,15 +3,11 @@
 ## 1. Overview
 
 We use the International Federation of Library Associations and
-Institutions' (IFLA) model, [Functional Requirements for Bibliographic
-Records (FRBR)](../assets/pdfs/frbr.pdf).
+Institutions' (IFLA) model, [Functional Requirements for Bibliographic Records (FRBR)](../assets/pdfs/frbr.pdf).
 
-FRBR is a conceptual model designed to describe entities, relationships,
-and attributes for all types of bibliographic and electronic resources,
-including books, websites, films, and music.
+FRBR is a conceptual model designed to describe entities, relationships, and attributes for all types of bibliographic and electronic resources, including books, websites, films, and music.
 
-This conceptual model serves as the foundation for T-Rex's bibliographic
-data structure.
+This conceptual model serves as the foundation for T-Rex's bibliographic data structure.
 
 ### 1.1 Entity Relationship Diagrams
 
@@ -19,6 +15,8 @@ Entity Relationship Diagrams (ER Diagrams) are visual blueprints for databases, 
 
 ![Example ER Diagram](../assets/images/frbr/one-to-many.png)  
 *Figure 1.1 – An example ER Diagram of a one-to-many relationship*
+
+Diagrams on this page are purely conceptual and may not reflect the final implementation of FRBR. For example, ID numbers and other practical attribute may be excluded from conceptual diagrams of an entity. 
 
 ## 2. Model Structure
 
@@ -77,25 +75,42 @@ FRBR allows for aggregate and component entities. For example, a work may repres
 
 Entities at the aggregate or component level operate in the same way as entities at the integral unit level; they are defined in the same terms, they share the same characteristics, and they are related to one another in the same way as entities at the integral unit level.  
 
-Sections TODO provide additional information on aggregate and component entities in the context of whole/part relationships.
+For example, look at Figure 2.4. The Bible is a work; however, there are many works inside the Bible. The two testaments may be considered unique works on their own. In each testament, there are many different works, too. 
+
+![Example Aggregate Work](../assets/images/frbr/aggregate_work.png)  
+*Figure 2.4 – An example of aggregate and component works inside the Bible*
+
+FRBR includes many aggregate and component relationship types across various forms of media. To dumb down this conceptual model, relationships here will typically be depicted in an A->B relationship, where A relatates B. For example, if A=Old_Testament, B=Genesis, relates=Includes, then Old_Testament Includes Genesis. 
+
+To view how FRBR actually represents aggregate and component works, review Sections 5.3.1.1., 5.3.2.1, 5.3.4.1, and 5.3.6.1 in the FRBR handbook. Later sections provide additional information on aggregate and component entities.
 
 
-## Group 1 Entities
+## 3. Entities in Detail
 
-### Work
+### 3.1. Work
 
-TODO
+Review [Group One](#group-one) for details about what a Work entity is. 
+
+![Example Aggregate Work](../assets/images/frbr/entities/work.png)  
+*Figure 3.1 – The work entity*
+
+#### Work Attributes
+
+1. **Form** – The type of creative structure it has, such as a novel, play, poem, essay, symphony, concerto, painting, webpage, or map.
+2. **Date** – When year the work was finalized. 
+3. **Language** – The initial language of a work. Expressions may differ in language from an initial work. For example, there is only one *Confessions* by Saint Augustine and it is in Latin, but there are many expressions that are English translations. 
+4. **Title** – The name of the work. The title should identify the work in the vernacular (i.e., Latin works should be given its translated name). 
 
 #### Distinguishing Works
 
 TODO
 
-#### Descriptive Works
+#### Aggregate Works
 
-TODO
+FRBR has a handful of different aggregate works. However, there are only a few that are relevant to T-Rex. 
 
-![The Work Entity](../assets/images/frbr/work.png)
-*Figure 1 - The Work entity in the FRBR model.*
+| Relationship Type | Referential Work | Autonomous Work |
+
 
 ### Expression
 
@@ -109,7 +124,7 @@ TODO
 
 TODO
 
-## Group 2 Entities
+## Group Two Entities
 
 TODO
 
